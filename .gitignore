@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+.ruff_cache/
+*.so
+*.so.tmp
+results/
+*.npz
+*.safetensors
+weights/

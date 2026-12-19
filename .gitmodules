@@ -1,0 +1,3 @@
+[submodule "kaze"]
+	path = kaze
+	url = https://github.com/kaze-project/kaze.git

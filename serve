@@ -1,0 +1,5 @@
+#!/bin/bash
+set -eu
+cd -- "$(dirname -- "$0")"
+export TRITON_DEFAULT_FP_FUSION=1
+exec .venv/bin/python -u server.py "$@"
